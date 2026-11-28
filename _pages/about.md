@@ -9,7 +9,7 @@ redirect_from:
 
 Hello! I am Yikai Si.
 
-I am an undergraduate student in the **Zhiyuan Honors Program (Physics Track)** at **Shanghai Jiao Tong University**, currently studying computational neuroscience under the supervision of Prof. [Shanshan Qin](https://ssqinlab.com/author/shanshan-qin%E7%A7%A6%E5%B1%B1%E5%B1%B1/). In fall 2027, I will begin my Ph.D. studies under the supervision of Dr. [Liu Ziyin](https://www.mit.edu/~ziyinl/).
+I am an undergraduate student in the **Zhiyuan Honors Program (Physics Track)** at **Shanghai Jiao Tong University**, currently studying computational neuroscience under the supervision of Prof. [Shanshan Qin](https://ssqinlab.com/author/shanshan-qin%E7%A7%A6%E5%B1%B1%E5%B1%B1/). In fall 2027, I will begin my Ph.D. studies under the supervision of [Professor Liu Ziyin](https://ziyin.pub/).
 
 ## Research Interest
 
@@ -19,6 +19,7 @@ My research interests span computational neuroscience and deep learning theory, 
 
 * **Shanghai Jiao Tong University** (2023 - 2027, Expected)
   * B.S. in Physics
+  * Minor in Finance
   * [Zhiyuan Honors Program](https://en.zhiyuan.sjtu.edu.cn/en/about/overview)
 
 ## Academic Papers
