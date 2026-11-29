@@ -13,8 +13,7 @@ title                    : "Yikai Si - Personal Page"
 title_separator          : "-"
 name                     : &name "Yikai Si"
 description              : &description "Yikai Si's research in computational neuroscience and deep learning theory"
-url                      : https://yksi2023.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
-                                                           # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
+url                      : https://yksi.net
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "yksi2023/yksi2023.github.io"
 
@@ -163,9 +162,25 @@ analytics:
 # Reading Files
 include:
   - .htaccess
-  - _pages
-  - files
 exclude:
+  # Keep the former Academic Pages template in source control only.
+  - _pages
+  - _posts
+  - _portfolio
+  - assets
+  - markdown_generator
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
+  - talkmap_out.ipynb
+  - files/bibtex1.bib
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
+  - images/themes
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -228,7 +243,7 @@ collections:
     output: true
     permalink: /:collection/:path/
   portfolio:
-    output: true
+    output: false
     permalink: /:collection/:path/
   talks:
     output: true
@@ -307,7 +322,6 @@ timezone: Etc/UTC # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 # Plugins
 plugins:
-  - jekyll-feed
   - jekyll-gist
   - jekyll-paginate
   - jekyll-sitemap
@@ -316,7 +330,6 @@ plugins:
 
 # Mimic GitHub Pages with --safe
 whitelist:
-  - jekyll-feed
   - jekyll-gist
   - jekyll-paginate
   - jekyll-sitemap
